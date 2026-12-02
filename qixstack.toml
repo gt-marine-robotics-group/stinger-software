@@ -21,7 +21,10 @@ dependencies = [
     "python3-pip",
     "git",
     "tmux",
-    "nano"
+    "nano",
+    "vim",
+    "ros-jazzy-ros-gz",
+    "ros-jazzy-foxglove-bridge"
 ]
 
 
