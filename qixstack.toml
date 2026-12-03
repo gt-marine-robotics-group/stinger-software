@@ -24,7 +24,9 @@ dependencies = [
     "nano",
     "vim",
     "ros-jazzy-ros-gz",
-    "ros-jazzy-foxglove-bridge"
+    "ros-jazzy-foxglove-bridge",
+    "ros-jazzy-xacro",
+    "ros-jazzy-rviz2"
 ]
 
 
@@ -37,6 +39,7 @@ dependencies = [
     "pigpio",
     "Adafruit-Blinka",
     "adafruit-circuitpython-icm20x",
+    "urdf-bridge-builder",
 ]
 
 [tool.colcon.dependencies]
