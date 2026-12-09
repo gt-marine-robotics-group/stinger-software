@@ -1,0 +1,2 @@
+Invoking command in '/home/stinger-software/colcon_ws/src/stinger-software/build/stinger_sim': /usr/bin/cmake /home/stinger-software/colcon_ws/src/stinger-software/stinger_sim -DCMAKE_INSTALL_PREFIX=/home/stinger-software/colcon_ws/src/stinger-software/install/stinger_sim
+Invoked command in '/home/stinger-software/colcon_ws/src/stinger-software/build/stinger_sim' returned '1': /usr/bin/cmake /home/stinger-software/colcon_ws/src/stinger-software/stinger_sim -DCMAKE_INSTALL_PREFIX=/home/stinger-software/colcon_ws/src/stinger-software/install/stinger_sim

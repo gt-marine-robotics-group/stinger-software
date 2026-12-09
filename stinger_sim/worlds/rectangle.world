@@ -240,19 +240,20 @@
     </model>
 
 
-    <!-- Inside faces enclose 3 m along X and 5 m along Y at the waterline. -->
+    <!-- Inside faces enclose 7 m along X and 3 m along Y at the waterline. -->
     <model name="rectangle_walls">
       <static>true</static>
+      <pose>2.5 0.8 0 0 0 1.5707963267948966</pose>
       <link name="east">
         <pose>1.55 0 0.25 0 0 0</pose>
         <collision name="collision">
           <geometry>
-            <box><size>0.1 5.2 0.5</size></box>
+            <box><size>0.1 7.2 0.5</size></box>
           </geometry>
         </collision>
         <visual name="visual">
           <geometry>
-            <box><size>0.1 5.2 0.5</size></box>
+            <box><size>0.1 7.2 0.5</size></box>
           </geometry>
         </visual>
       </link>
@@ -260,17 +261,17 @@
         <pose>-1.55 0 0.25 0 0 0</pose>
         <collision name="collision">
           <geometry>
-            <box><size>0.1 5.2 0.5</size></box>
+            <box><size>0.1 7.2 0.5</size></box>
           </geometry>
         </collision>
         <visual name="visual">
           <geometry>
-            <box><size>0.1 5.2 0.5</size></box>
+            <box><size>0.1 7.2 0.5</size></box>
           </geometry>
         </visual>
       </link>
       <link name="north">
-        <pose>0 2.55 0.25 0 0 0</pose>
+        <pose>0 3.55 0.25 0 0 0</pose>
         <collision name="collision">
           <geometry>
             <box><size>3 0.1 0.5</size></box>
@@ -283,7 +284,7 @@
         </visual>
       </link>
       <link name="south">
-        <pose>0 -2.55 0.25 0 0 0</pose>
+        <pose>0 -3.55 0.25 0 0 0</pose>
         <collision name="collision">
           <geometry>
             <box><size>3 0.1 0.5</size></box>
@@ -311,6 +312,81 @@
       </attenuation>
       <direction>0.5 0.1 -0.9</direction>
     </light>
+
+    <model name="red_buoy">
+      <pose>4.25 1.7 0.1 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <sphere>
+              <radius>0.15</radius>
+            </sphere>
+          </geometry>
+          <material>
+            <ambient>1 0 0 1</ambient>
+            <diffuse>1 0 0 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <sphere>
+              <radius>0.15</radius>
+            </sphere>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+
+    <model name="green_buoy">
+      <pose>4.25 -0.1 0.1 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <sphere>
+              <radius>0.15</radius>
+            </sphere>
+          </geometry>
+          <material>
+            <ambient>0 1 0 1</ambient>
+            <diffuse>0 1 0 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <sphere>
+              <radius>0.15</radius>
+            </sphere>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+
+    <model name="yellow_buoy_0">
+      <pose>0.75 1.65 0.1 0 0 0</pose>
+      <static>true</static>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <sphere>
+              <radius>0.15</radius>
+            </sphere>
+          </geometry>
+          <material>
+            <ambient>1 1 0 1</ambient>
+            <diffuse>1 1 0 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <sphere>
+              <radius>0.15</radius>
+            </sphere>
+          </geometry>
+        </collision>
+      </link>
+    </model>
 
   </world>
 </sdf>
