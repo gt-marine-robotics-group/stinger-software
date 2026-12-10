@@ -35,5 +35,7 @@ def generate_launch_description():
                     'launch',
                     'sllidar_c1_launch.py'
                 ])
-            ]))
+            ]),
+            launch_arguments={'frame_id': 'lidar'}.items(),
+        ),
     ])
