@@ -17,6 +17,7 @@ from sensor_msgs.msg import NavSatFix
 class GpsPublisher(Node):
     def __init__(self):
         super().__init__('gps_serial_reader')
+        self.declare_parameter('frame_id', 'gps_link')
         
         # Serial port configuration
         self.declare_parameter('port', '/dev/serial0') # replace with actual port
@@ -53,7 +54,7 @@ class GpsPublisher(Node):
             msg.latitude = latitude
             msg.longitude = longitude
             msg.altitude = altitude
-            msg.header.frame_id = 'gps_link'
+            msg.header.frame_id = self.get_parameter('frame_id').value
             msg.header.stamp = self.get_clock().now().to_msg()
 
             # self.get_logger().info(f'GPS Fix:: Lat={latitude}, Long={longitude}, Alt={altitude}')

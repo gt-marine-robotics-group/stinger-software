@@ -33,6 +33,7 @@ img_qos = QoSProfile(
 class CameraPublisher(Node):
     def __init__(self):
         super().__init__('usbcamera_publisher')
+        self.declare_parameter('frame_id', 'camera_link')
         
         # Initialize OpenCV capture for the USB camera (0 is the default device ID)
         self.image_pub = self.create_publisher(
@@ -62,7 +63,7 @@ class CameraPublisher(Node):
             msg.header.stamp = self.get_clock().now().to_msg()
             
             # 2. Give the message a frame_id (required for RViz/Foxglove)
-            msg.header.frame_id = 'camera_link'
+            msg.header.frame_id = self.get_parameter('frame_id').value
             # -----------------------
 
             # Publish the image frame

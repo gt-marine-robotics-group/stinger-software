@@ -73,10 +73,10 @@ class TeleopKeyboardNode(Node):
         super().__init__('stinger_teleop_keyboard')
 
         # Publishers for both topic naming conventions
-        self.pub_left = self.create_publisher(Float64, '/thrusters/left/thrust', 10)
-        self.pub_right = self.create_publisher(Float64, '/thrusters/right/thrust', 10)
-        self.pub_port_stinger = self.create_publisher(Float64, '/stinger/thruster_port/cmd_thrust', 10)
-        self.pub_stbd_stinger = self.create_publisher(Float64, '/stinger/thruster_stbd/cmd_thrust', 10)
+        self.pub_left = self.create_publisher(Float64, 'thrusters/left/thrust', 10)
+        self.pub_right = self.create_publisher(Float64, 'thrusters/right/thrust', 10)
+        self.pub_port_stinger = self.create_publisher(Float64, 'stinger/thruster_port/cmd_thrust', 10)
+        self.pub_stbd_stinger = self.create_publisher(Float64, 'stinger/thruster_stbd/cmd_thrust', 10)
 
         # State
         self.linear_speed = 0.0      # Forward / Reverse [-100, 100]
