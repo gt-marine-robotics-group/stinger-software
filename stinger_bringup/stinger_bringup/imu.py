@@ -25,6 +25,7 @@ import math
 class IMUPublisher(Node):
     def __init__(self):
         super().__init__('imu_publisher')
+        self.declare_parameter('frame_id', 'imu_link')
         
         # Initialize IMU sensor over I2C
         i2c = board.I2C()
@@ -66,7 +67,7 @@ class IMUPublisher(Node):
     
     def publish_imu_data(self):
         msg = Imu()
-        msg.header.frame_id = "imu_link"
+        msg.header.frame_id = self.get_parameter('frame_id').value
         msg.header.stamp = self.get_clock().now().to_msg()
 
         # Read IMU sensor data
